@@ -1,0 +1,70 @@
+/* Background & Body */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: url('../images/Gemini_Generated_Image_o0bwx3o0bwx3o0bw.png') no-repeat center center fixed;
+  background-size: cover;
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Dashboard Card Container */
+.dashboard-container {
+  max-width: 600px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.80);
+  border-radius: 16px;
+  padding: 40px;
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  backdrop-filter: blur(3px);
+}
+
+/* Heading */
+.dashboard-container h1 {
+  color: #0b3d91;
+  margin-bottom: 10px;
+  font-size: 28px;
+}
+
+/* Actions */
+.dashboard-container .actions {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Dashboard Buttons */
+.dashboard-container .actions a {
+  text-decoration: none;
+  background: linear-gradient(135deg, #0b3d91, #3f77c4);
+  color: white;
+  padding: 14px;
+  border-radius: 10px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 12px rgba(11, 61, 145, 0.3);
+}
+
+.dashboard-container .actions a:hover {
+  background: linear-gradient(135deg, #092d6a, #3065b3);
+  box-shadow: 0 6px 18px rgba(11, 61, 145, 0.4);
+}
+
+/* Logout Button */
+.logout {
+  background: linear-gradient(135deg, #b30000, #cc0000) !important;
+  box-shadow: 0 4px 12px rgba(204, 0, 0, 0.3) !important;
+}
+
+.logout:hover {
+  background: linear-gradient(135deg, #990000, #b80000) !important;
+  box-shadow: 0 6px 18px rgba(204, 0, 0, 0.5) !important;
+}

@@ -1,0 +1,153 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: url('../images/Gemini_Generated_Image_vzx23tvzx23tvzx2.png') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #222;
+  overflow: hidden;
+  position: relative;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  z-index: 0;
+}
+
+.dashboard-container {
+  position: relative;
+  z-index: 1;
+  max-width: 600px;
+  width: 90%;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 40px 30px;
+  border-radius: 20px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.8s ease;
+}
+
+.dashboard-container h1 {
+  color: #003366;
+  font-size: 2rem;
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+.dashboard-container p {
+  font-size: 1rem;
+  margin: 6px 0;
+}
+
+.actions {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.actions a {
+  text-decoration: none;
+  background: linear-gradient(135deg, #003c74, #005fa3);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 500;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0 4px 12px rgba(0, 60, 116, 0.25);
+}
+
+.actions a:hover {
+  transform: scale(1.03);
+  background: linear-gradient(135deg, #005fa3, #007dd6);
+  box-shadow: 0 6px 18px rgba(0, 60, 116, 0.35);
+}
+
+.logout {
+  background: linear-gradient(135deg, #a40000, #cc0000) !important;
+  box-shadow: 0 4px 12px rgba(164, 0, 0, 0.3) !important;
+}
+
+.logout:hover {
+  background: linear-gradient(135deg, #cc0000, #e60000) !important;
+  box-shadow: 0 6px 18px rgba(204, 0, 0, 0.5) !important;
+}
+
+/* Toast Notification */
+.toast {
+  background: #fff3cd;
+  border: 1px solid #ffeeba;
+  color: #856404;
+  padding: 10px 16px;
+  border-radius: 8px;
+  margin: 20px auto 10px;
+  width: 100%;
+  max-width: 480px;
+  text-align: center;
+  font-size: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  position: relative;
+  animation: slideDown 0.5s ease forwards;
+}
+
+.toast a {
+  margin-left: 10px;
+  color: #004085;
+  text-decoration: underline;
+  font-weight: 600;
+}
+
+.close-toast {
+  position: absolute;
+  top: 5px;
+  right: 12px;
+  cursor: pointer;
+  font-weight: bold;
+  color: #856404;
+}
+
+/* Fade animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Slide animation for toast */
+@keyframes slideDown {
+  from {
+    transform: translateY(-20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive */
+@media (max-width: 500px) {
+  .dashboard-container {
+    padding: 30px 20px;
+  }
+
+  .actions a {
+    font-size: 15px;
+  }
+}

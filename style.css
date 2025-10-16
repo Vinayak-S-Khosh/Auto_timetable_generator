@@ -1,0 +1,13 @@
+body {
+  background: #f4f4f4;
+  font-family: Arial, sans-serif;
+}
+
+.login-box {
+  background: #fff;
+  padding: 30px;
+  margin: 100px auto;
+  width: 300px;
+  box-shadow: 0 0 10px #ccc;
+  border-radius: 10px;
+}

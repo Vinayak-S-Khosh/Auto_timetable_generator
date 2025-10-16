@@ -1,0 +1,76 @@
+/* Base styles */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #eaf1f8; /* soft blue background */
+  margin: 0;
+  padding: 0;
+}
+
+/* Container */
+.announcements-container {
+  max-width: 800px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Header */
+.announcements-container h2 {
+  font-size: 26px;
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.announcements-container h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 3px;
+  background: #007bff;
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+/* List styles */
+.announcement-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each announcement item */
+.announcement-item {
+  background: #f0f7ff;
+  border-left: 5px solid #007bff;
+  padding: 16px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.announcement-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* Text */
+.announcement-item p {
+  font-size: 17px;           /* Slightly larger */
+  color: #1a1a1a;            /* Darker text */
+  margin: 0 0 10px;
+  line-height: 1.6;
+}
+
+/* Meta info */
+.meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px dashed #ccc;
+  padding-top: 8px;
+}

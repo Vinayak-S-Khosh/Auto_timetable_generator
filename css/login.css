@@ -1,0 +1,105 @@
+/* Base Setup */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* Background Blur using ::before */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('../images/Gemini_Generated_Image_aowuvpaowuvpaowu.png') no-repeat center center / cover;
+  filter: blur(4px); /* Slight blur */
+  z-index: -1;
+}
+
+/* Login container */
+.login-container {
+  max-width: 400px;
+  width: 90%;
+  z-index: 1;
+  position: relative;
+  padding: 20px;
+}
+
+/* Login card */
+.login-box {
+  background-color: rgba(255, 255, 255, 0.92); /* Almost solid white */
+  border-radius: 14px;
+  padding: 35px 30px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+/* Gradient heading */
+.login-box h2 {
+  background: linear-gradient(90deg, #f7f6f8, #f7f6f8);
+ 
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 8px;
+  font-size: 15px;
+
+  /* Glass effect */
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  border: 1px solid rgba(19, 11, 11, 0.137);
+  color: #1e1e1e;
+}
+
+.login-box input::placeholder {
+  color: #444;
+}
+
+
+/* Button */
+.login-box button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(90deg, #5e35b1, #3a0ca3);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.login-box button:hover {
+  background: linear-gradient(90deg, #4527a0, #2a0875);
+  transform: translateY(-2px);
+}
+
+/* Extra info */
+.show-password {
+  display: block;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+.note {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 15px;
+}

@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right top, #e0f0ff, #c3e4ff, #a8d7ff, #8ccaff, #70bcff);
+  min-height: 100vh;
+  background-attachment: fixed;
+}
+
+.dashboard-container {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 60px 30px;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+.dashboard-header {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.dashboard-header h1 {
+  font-size: 32px;
+  color: #032f5c;
+  margin-bottom: 12px;
+}
+
+.dashboard-header p {
+  font-size: 18px;
+  color: #333;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+.dashboard-card {
+  background: #ffffff;
+  padding: 40px 20px;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  color: #333;
+  text-decoration: none;
+}
+
+.dashboard-card i {
+  font-size: 40px;
+  color: #007bff;
+  margin-bottom: 18px;
+}
+
+.dashboard-card span {
+  display: block;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-7px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.12);
+}
+
+.logout-card {
+  background: #ffebeb;
+}
+
+.logout-card i {
+  color: #c00;
+}
+
+.logout-card span {
+  color: #a10000;
+}
+.logout-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #c62828;
+  color: white;
+  padding: 10px 14px;
+  border-radius: 50px;
+  font-size: 18px;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+}
+
+.logout-btn:hover {
+  background-color: #a40000;
+}

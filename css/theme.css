@@ -1,0 +1,35 @@
+/*body.grey-theme { background-color: #4a4a4a; color: #eee; }
+
+body.grey-theme .top-nav { background: linear-gradient(90deg, #333, #555); }
+body.grey-theme .hero-container,
+body.grey-theme .form-container,
+body.grey-theme .login-box,
+body.grey-theme .card-container,
+body.grey-theme .feedback-list,
+body.grey-theme .announcement-card {
+    background-color: #5a5a5a; color: #eee;
+    border: 1px solid #666;
+}
+body.grey-theme .role-card {
+    background-color: #555; color: #f0f0f0;
+}
+body.grey-theme .role-card:hover {
+    background-color: #666;
+}
+
+body.grey-theme input, body.grey-theme select, body.grey-theme textarea {
+    background-color: #666; color: #eee; border: 1px solid #888;
+}
+body.grey-theme button {
+    background-color: #777; color: #fff; border: 1px solid #999;
+}
+body.grey-theme button:hover {
+    background-color: #666;
+}
+
+body.grey-theme .timetable th {
+    background-color: #666; color: #fff;
+}
+body.grey-theme .timetable td {
+    background-color: #5a5a5a; color: #eee; border: 1px solid #777;
+}

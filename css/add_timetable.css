@@ -1,0 +1,89 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #f4f9fd;
+  margin: 0;
+  padding: 20px;
+}
+
+.form-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.08);
+}
+
+h2 {
+  text-align: center;
+  color: #0077cc;
+}
+
+label {
+  display: block;
+  margin: 15px 0 5px;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  background: #fff;
+  border: 1px solid #ccc;
+}
+
+.editor-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.editor-table th, .editor-table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  vertical-align: middle;
+  min-width: 150px;
+}
+
+.teacher-select {
+  background: #fff;
+}
+
+.toggle-container {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+
+.error {
+  color: red;
+  font-weight: bold;
+  background: #fee;
+  padding: 10px;
+  border: 1px solid #f00;
+}
+
+.success {
+  color: green;
+  font-weight: bold;
+  background: #efe;
+  padding: 10px;
+  border: 1px solid #0c0;
+}
+
+button {
+  background: #0077cc;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+button:hover {
+  background: #005fa3;
+}
